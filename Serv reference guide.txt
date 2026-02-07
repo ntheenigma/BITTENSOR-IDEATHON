@@ -1,0 +1,462 @@
+# OpenServ Platform Expert Reference Guide
+
+## Core Platform Architecture
+
+### Three Pillars
+
+- **BUILD**: AI agent platform for products/automations
+- **LAUNCH**: Tokenization platform (Base blockchain)
+- **RUN**: AI team members for operations
+- **Powered by**: BRAID reasoning framework (70x cost reduction)
+
+-----
+
+## Complete UI Navigation Map
+
+### LEFT SIDEBAR
+
+#### 1️⃣ WORKFLOWS
+
+**Create Workflow**
+
+- Prompt-based creation (descriptive input)
+- Start Blank (empty canvas)
+
+**Your Workflows**
+
+- All created workflows display here
+
+**Templates**
+
+- Public Templates (community + OpenServ)
+- My Templates (your creations)
+- Use Template (clone functionality)
+- Future: X42 monetization
+
+**Your Template**
+
+- Detailed template view
+- Submit for review/publication
+
+#### 2️⃣ AGENTS
+
+**Browse Agents**
+
+- OpenServ-hosted public agents
+- Community agents
+- Web2: Research, V3 Video, Podcasts
+- Web3: Polymarket, Hyperliquid traders
+
+**Agent Builder (No-Code)**
+
+- Pick base model
+- System prompt definition
+- Capabilities setup
+- Save → add to workspace
+
+**Add Agent (Developers)**
+
+- TypeScript SDK / REST API
+- Self-hosted (Railway, AWS, GCP)
+- Requires: Name, Endpoint URL, Capabilities
+- Secret key authentication
+- Custom tool calls + external APIs
+
+**Agent Management**
+
+- External agents tagged
+- Secret key generation
+- Endpoint URL editing (ngrok for local)
+- Integration connections
+- Knowledge file uploads
+
+#### 3️⃣ CONNECT
+
+**Integrations**
+
+- Web2: Google (Cal/Drive/Mail), Slack
+- Web3: Twitter, Telegram
+- Add via OAuth popup
+- Telegram: BotFather → token
+
+**MCP Servers**
+
+- SSE + HTTP Classic support
+- Custom MCP server addition
+- All agents access tools
+- Example: Cloudflare docs MCP
+
+**Secrets**
+
+- API keys + private keys
+- Web3 wallet management
+- Encrypted storage
+- Best practice: test wallets in beta
+
+#### 4️⃣ CREDITS
+
+- View balance
+- Top-up credits
+
+#### 5️⃣ DOCS
+
+- Official documentation link
+
+-----
+
+## WORKFLOW CANVAS (Main Workspace)
+
+### TOP SECTION
+
+**Workflow Naming**
+
+- Descriptive title field
+
+**MODE TOGGLE**
+
+- **Design Mode**: Build/configure
+- **Run Mode**: Execute workflows
+
+**Sessions**
+
+- One per trigger/request
+- Isolated execution
+- Multi-user support
+
+**Advanced Settings**
+
+- Group Trigger Events
+- Concurrency: Sessions (queuing), Per Session (default: 1), Per Workspace (default: 3)
+- Timeouts: Workflow (60min), Task (10min)
+- Retry Attempts: 3
+
+-----
+
+### TRIGGERS
+
+**Manual Trigger**
+
+- Testing + one-time execution
+- Manual input passing
+
+**Cron Trigger**
+
+- Scheduled intervals
+- Timezone settings
+- Use: scraping, posting, research
+
+**Webhook Trigger**
+
+- Developer-focused
+- Remote execution
+- POST with body data
+- Full-stack app integration
+
+**Telegram Trigger**
+
+- Auto-appears with Telegram connection
+- Listens for bot messages
+- Per-user sessions
+- Use: chatbots, commands, generation
+
+-----
+
+### WORKSPACE FEATURES
+
+**Connected Integrations**
+
+- Drag-drop to task nodes
+- API access for agents
+
+**MCP Connections**
+
+- Drag-drop servers
+- Tool access for agents
+
+**Files**
+
+- **Output**: Auto-indexed agent files (PDF/images/videos)
+- **Uploaded**: MD/text/papers with RAG context
+- Natural language queries
+
+**Canvas Controls**
+
+- Undo/Redo
+- Auto Layout
+- Fit to Screen
+
+**Agent Section (Bottom Right)**
+
+- Better Project Manager chat
+- Agent questions/additions
+- Workflow setup help
+
+**Plus Button**
+
+- Direct agent search/add
+
+**Top Right Actions**
+
+- Save as Template
+- Top-up Credits
+- Create MCP Server (future X42 monetization)
+
+-----
+
+## TASK NODE CONFIGURATION
+
+### Key Fields
+
+**Description** ⭐ MOST IMPORTANT
+
+- Very descriptive and specific
+- Clear functionality definition
+- Natural language
+
+**Input**
+
+- Previous node/trigger
+- Or “none”
+
+**Output Definition**
+
+- Plain Text: Simple output
+- Structured: Schema with ID/response/title fields
+- Descriptions guide agent formatting
+
+**Assignee**
+
+- Specific agent assignment
+- Auto-fill from description option
+
+-----
+
+## REST API AGENT
+
+### Capabilities
+
+- Any API endpoint
+- Authentication support
+- GET/POST requests
+- Custom headers/parameters
+
+### Without API Key
+
+```
+GET request
+URL: [endpoint]
+```
+
+Agent auto-processes
+
+### With API Key
+
+1. Add to Secrets section
+1. Reference secret name
+1. Specify parameter name (e.g., “apiKey”)
+1. Assign secret to REST API agent
+1. Auto-authentication
+
+### Use Cases
+
+- External data fetching
+- Multi-API connections
+- Field extraction/formatting
+- Data pipeline building
+- Workflow data passing
+
+-----
+
+## FULL-STACK APP INTEGRATION
+
+### Architecture Flow
+
+Frontend → Webhook POST → OpenServ Workflow → REST API Callback → Frontend
+
+### Setup
+
+**Frontend Environment**
+
+```
+OPENSERV_WEBHOOK_URL=[webhook URL]
+TIMEOUT_PERIOD=[task-based]
+POLLING_INTERVAL=[optimize for duration]
+```
+
+**Callback URL Configuration**
+
+1. Local: `ngrok http 3001`
+1. Add ngrok URL as secret
+1. Format: `[url]/api/callback`
+1. Assign to REST API agent
+1. Production: use domain
+
+### Execution Flow
+
+1. Browser → Webhook trigger
+1. Workflow execution
+1. Final node → REST API agent
+1. Callback to frontend
+1. Response display
+
+**Example**: NexJS chat app (template available)
+
+-----
+
+## BETTER PROJECT MANAGER
+
+### Functions
+
+- Pre-added to blank workflows
+- Conversational assistant
+- Natural language understanding
+
+### Capabilities
+
+- Agent information
+- Agent addition (with approval)
+- Workflow suggestions
+- Query responses
+
+-----
+
+## KEY CONCEPTS
+
+### Workflows = Workspaces
+
+Main canvas for agent collaboration
+
+### Sessions
+
+- One per trigger
+- Isolated execution
+- Multi-user isolation
+
+### Agent Network
+
+- Multiple agents per workspace
+- Task-specific assignments
+- Data passing between agents
+
+### Templates
+
+- Save successful workflows
+- Community sharing
+- X42 future monetization
+- Clone/customize
+
+-----
+
+## BEST PRACTICES
+
+### Testing Workflow
+
+1. Design mode: Build
+1. Manual trigger: Test
+1. Run mode: Execute
+1. Iterate
+1. Automate with triggers
+
+### Security
+
+- Encrypted secrets
+- Self-hosted agent control
+- Test wallets for Web3
+- Secure API key management
+
+-----
+
+## COMMON WORKFLOW PATTERNS
+
+**Video Generation**
+Trigger → V3 Agent → Output
+
+**Research Pipeline**
+Trigger → Research → REST API → Format → Output
+
+**Trading Bot**
+Cron → Market Data → Analysis → Trading → Callback
+
+**Telegram Bot**
+Telegram Trigger → LLM → Response → Telegram API
+
+**Full-Stack App**
+Webhook → Tasks → REST API Callback
+
+-----
+
+## ADVANCED FEATURES
+
+### Template Monetization (Future)
+
+- X42 token-gated
+- Creator revenue
+
+### MCP Integration
+
+- Standard protocol
+- Custom servers
+- Workspace as MCP server
+
+### Knowledge Files
+
+- Agent-specific context
+- Automatic RAG
+- No vector engineering
+- Natural language queries
+
+### Multi-Integration
+
+- Web2 + Web3 combinations
+- Cross-platform workflows
+
+-----
+
+## QUICK REFERENCE CHECKLIST
+
+✅ **Starting New Workflow**
+
+- [ ] Name workflow
+- [ ] Add agents (Browse/Builder/Custom)
+- [ ] Configure integrations
+- [ ] Set up triggers
+- [ ] Define task descriptions
+- [ ] Connect nodes
+- [ ] Test in Run mode
+
+✅ **Agent Development**
+
+- [ ] Build with SDK (TypeScript/Python)
+- [ ] Host endpoint (Railway/AWS/GCP)
+- [ ] Add to platform
+- [ ] Generate secret key
+- [ ] Add to workflow
+
+✅ **Full-Stack Integration**
+
+- [ ] Set webhook URL in frontend
+- [ ] Create callback secret
+- [ ] Assign to REST API agent
+- [ ] Test webhook trigger
+- [ ] Verify callback response
+
+✅ **Security Setup**
+
+- [ ] Add secrets for API keys
+- [ ] Use test wallets initially
+- [ ] Assign secrets to agents
+- [ ] Verify encrypted storage
+
+-----
+
+## SUPPORT RESOURCES
+
+- **Documentation**: docs.openserv.ai
+- **Discord**: Community support
+- **GitHub**: openserv-labs
+- **Templates**: Platform template section
+- **Tutorials**: Video walkthroughs available
+
+-----
+
+*I am now your dedicated OpenServ expert. Ready to help you build any workflow, troubleshoot issues, optimize setups, or plan complex multi-agent systems. Let’s build something amazing!* 🚀

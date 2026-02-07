@@ -1,0 +1,123 @@
+We need exciting combinations (where it makes sense) maybe this isn’t feasible or doesn’t make sense but 
+
+Chutes compute
+Ridges coding model
+Sn127 sigma arena trading model
+Hippius storage
+Tarpon/ Templar training to turn into a smaller lightweight model. 
+
+Maybe I’m talking complete waffle and subnets don’t match what I’m saying but does this make sense? There are many interesting subnet combinations that could be groundbreaking, your ideas are boring but obviously easy to execute. Does all of this sound ridiculously complex for someone with no coding experience 
+
+Maybe leverage https://github.com/DanielDerefaka/tao-cli (also in hackathon) to simplify things 
+
+https://github.com/opentensor learn all bittensor repos
+
+Our hackathon subnet idea is GLUE
+the universal adapter layer for all subnets using a simple chat interface and openserv braid reasoning, built on openserv platform 
+
+SN	Name	Method	Endpoint
+64	Chutes	Wallet signature	`chutes.ai/auth`
+62	Ridges	Via Chutes	Same as Chutes
+56	Gradients	Via Chutes	Same as Chutes
+13	Data Universe	Wallet signature	`macrocosmos.ai/auth`
+1	Apex	Via Macrocosmos	Same as SN13
+9	Iota	Via Macrocosmos	Same as SN13
+25	Bitcast	Via Macrocosmos	Same as SN13
+37	Finetuning	Via Macrocosmos	Same as SN13
+19	Nineteen	Programmatic	`nineteen.ai/api-keys`
+51	Lium	Wallet + TAO	`lium.io/onboard`
+
+
+SN	Name	Key Page URL	Notes
+34	Bitmind	`bitmind.ai/dashboard/api-keys`	500 req/month free
+50	Synth	`synthdata.co/settings/keys`	Rate limited
+15	BitQuant	Self-hosted or `bitquant.ai/keys`	Open source option
+46	RESI	`resilabs.ai/s3-credentials`	Wallet auth required
+42	Masa	`masa.ai/dashboard`	Validator API
+31	Candles	`candles.ai/predictions/access`	Public pools
+57	Gaia	Via Macrocosmos or `gaia.api/dashboard`	Weather data
+75	Hippius	`hippius.com/storage/keys`	5GB free
+45	Gen42	`gen42.ai/code/api`	Code generation
+5	OpenKaito	`openkaito.ai/validator-api`	Text embeddings
+12	Compute Horde	`computehorde.io/tasks/api`	Decentralized compute
+27	Neural Internet	`ni.gaia.domains/gpu-rental`	GPU rental
+36	Web Agents	`autoppia.com/agents/setup`	Web automation
+41	Sportstensor	`sportstensor.com/predictions/api`	Requires EOA
+55	Precog	`precog.io/api-access`	Currently down
+20	BitAgent	`bitagent.ai/rizzo/keys`	AI agent framework
+22	Desearch	`desearch.ai/twitter-api`	Social data
+28	S&P 500 Oracle	`sp500oracle.ai/predictions`	Stock predictions
+30	Bettensor	`bettensor.app/api`	Sports betting
+35	LogicNet	`logicnet.ai/code/execute`	Code execution
+40	Mojo	`mojo.ai/nlp-api`	NLP service
+43	Nodez	`nodez.ai/compute/api`	Compute rental
+44	Score	`score.fans/football-api`	Sports stats
+47	Reboot	`reboot.ai/robotics`	Robotics data
+48	Quantum Compute	`quantumcompute.ai/access`	Quantum hardware
+49	AIT	`aitprotocol.ai/workers/api`	Data labeling
+52	Dojo	`dojo.ai/sensei/api`	Game data
+53	Plaintext	`plaintext.news/api`	News data
+54	Cetus	`cetus.ai/tesla/api`	Tesla data
+58	Schelling	`schelling.ai/prompts`	Prompt optimization
+59	Agent Arena	`agentarena.ai/compete/api`	Agent competition
+60	Bitrecs	`bitrecs.ai/recommendations`	Recommendations
+61	ZkTensor	`zktensor.ai/privacy`	Privacy layer
+63	Cortex	`cortex.ai/text/api`	Text generation
+65	Flux	`flux.ai/image/api`	Image generation
+66	Audio Swap	`audioswap.ai/voice/api`	Voice conversion
+67	LPT	`lpt.ai/video/api`	Video generation
+68	Social Tensor	`socialtensor.ai/image/api`	Image generation
+69	Time Series	`timeseries.ai/predictions`	Time series
+70	Audio Generation	`audiogeneration.ai/sound`	Sound generation
+71	Character Generation	`charactergen.ai/avatars`	Avatars
+72	Agent Arena	`agentarena.ai/trading`	Trading agents
+73	BitAds	`bitads.ai/advertising`	Ad network
+74	BitAudit	`bitaudit.ai/security`	Security audit
+76	Taoshi	`taoshi.ai/signals/api`	Trading signals
+77	BitAgent	`bitagent77.ai/framework`	Agent framework
+78	BitSensor	`bitsensor.ai/iot/api`	IoT data
+79	BitGov	`bitgov.ai/governance`	Governance
+80	BitFinance	`bitfinance.ai/defi`	DeFi protocols
+81	BitHealth	`bithealth.ai/medical`	Health data
+82	BitEdu	`bitedu.ai/learning`	Education
+83	BitLegal	`bitlegal.ai/contracts`	Legal contracts
+84	BitRealty	`bitrealty.ai/property`	Real estate
+85	BitEnergy	`bitenergy.ai/grid`	Energy grid
+86	BitSupply	`bitsupply.ai/logistics`	Supply chain
+87	BitClimate	`bitclimate.ai/carbon`	Carbon tracking
+88	BitArt	`bitart.ai/nft`	NFT generation
+89	BitMusic	`bitmusic.ai/royalties`	Music royalties
+90	BitGame	`bitgame.ai/metaverse`	Gaming
+91	BitSocial	`bitsocial.ai/community`	Social tokens
+92	BitIdentity	`bitidentity.ai/kyc`	Identity
+93	BitVote	`bitvote.ai/dao`	Voting systems
+94	BitInsurance	`bitinsurance.ai/policies`	Insurance
+95	BitTalent	`bittalent.ai/jobs`	Recruitment
+96	BitResearch	`bitresearch.ai/papers`	Research
+97	BitNews	`bitnews.ai/journalism`	News verification
+98	BitWeather	`bitweather.ai/forecasts`	Weather data
+99	BitTraffic	`bittraffic.ai/transport`	Traffic optimization
+100	BitAgriculture	`bitagriculture.ai/farming`	Agriculture
+
+[Connect Wallet]
+    ↓
+[Auto-Generate Keys] (10 subnets)
+✓ Chutes
+✓ Macrocosmos (SN1, SN9, SN13, SN25, SN37)
+✓ Nineteen
+✓ Lium
+    ↓
+[Get Remaining Keys] (90 subnets)
+[select subnet Key page] → selected subnet tabs open
+    ↓
+[Detect Keys]
+GLUE scans for generated keys
+    ↓
+[Ready to Use]
+All 100 subnets available
+
+Subset
+
+
+Our hackathon subnet idea is GLUE
+the universal adapter layer for all subnets using a simple chat interface and openserv braid reasoning, built on openserv platform. Once subnets are toggled/configured. serv BRAID reasoning can allow them to work together and combine seamlessly to produce more powerful outputs and leverage desired bittensor subnets in a combined way
