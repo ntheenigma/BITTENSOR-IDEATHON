@@ -1,0 +1,39 @@
+{
+  "name": "glue-subnet-adapter",
+  "version": "1.0.0",
+  "description": "GLUE - Universal adapter layer for Bittensor subnets with OpenServ BRAID reasoning",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "lint": "eslint src/ --ext .ts",
+    "test": "jest --passWithNoTests"
+  },
+  "keywords": [
+    "bittensor",
+    "openserv",
+    "braid",
+    "subnet",
+    "adapter",
+    "glue"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@openserv-labs/sdk": "^1.0.0",
+    "axios": "^1.7.0",
+    "dotenv": "^16.4.0",
+    "ethers": "^6.13.0",
+    "express": "^4.21.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.14.0",
+    "eslint": "^8.57.0",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.2.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.5.0"
+  }
+}
